@@ -5,7 +5,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - run: - run: cmake -S JDS-EQ/JDS-EQ -B build -A x64
+      - run: - cmake -S JDS-EQ/JDS-EQ -B build -A x64
       - run: cmake --build build --config Release --parallel
       - uses: actions/upload-artifact@v4
         with:
